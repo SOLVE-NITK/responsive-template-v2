@@ -81,7 +81,7 @@ h1 {
   list-style: none;
   display: flex;
   flex-direction:  1;
-  gap: 3rem;
+  gap: 2rem;
   font-size: 2rem;
 }
 
@@ -109,8 +109,8 @@ h1 {
 }
 
 .icons {
-  width: 4rem;
-  height: 4rem;
+  width: 3rem;
+  height: 3rem;
   color: var(--clr-title-background);
 }
 
@@ -417,7 +417,7 @@ td:nth-child(2) {
 }
 
 canvas#simscreen {
-  width: auto;
+  width: 35rem;
   height: auto;
  
   /* background-color: red; */

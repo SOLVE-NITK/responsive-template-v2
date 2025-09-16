@@ -64,6 +64,10 @@
   grid-row: 5/6;
 }
 
+.title-div{
+  gap:2rem
+}
+
 .datatable {
     grid-row: 3/4;
     grid-column: 1/-1;
@@ -71,10 +75,15 @@
     /* justify-self: flex-start; */
   } 
   canvas#simscreen {
-  width: 38rem;
+  width: 35rem;
   height: auto;
  
   /* background-color: red; */
+}
+
+.title-div-container {
+  
+  padding: 0.25rem 0.25rem;
 }
 .title-div h1{
   font-size: 1.8rem;
@@ -83,6 +92,12 @@
   width: 8rem;
   margin-left: 0.5rem;
    
+}
+.comments{
+  grid-template-columns: 1fr;
+}
+#commentboxright{
+  justify-self: start;
 }
 }
 
@@ -112,6 +127,9 @@
 
 .title-div h1{
   font-size: 2.8rem;
+}
+.comments{
+  grid-template-columns: 1fr 1fr;
 }
 
 }
